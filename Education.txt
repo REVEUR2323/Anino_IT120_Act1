@@ -2,4 +2,8 @@ ElementarySchool: Casoces
 YearGraduate: 2016-2017
 Highschool: CCNHS
 YearGraduate: 2022-2023
+------------------
+College: CSUCC
+Program: BSIT
+YearLevel: 3rd Year
  
