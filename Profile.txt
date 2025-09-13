@@ -5,3 +5,11 @@ Gender: Female
 Age: 20 years old
 BirthDate: September 12, 2005
 Contact: 09567616821
+-------------------------
+BirthPlace: San Vicente, Jabonga, ADN
+Religion: Roman Catholic
+Father's Name: Adelfo P.Anino
+Occupation: Driver
+Mother's Name: Lilian T. Anino
+Occupation: Housewife
+
