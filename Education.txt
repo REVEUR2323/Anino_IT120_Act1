@@ -1,0 +1,5 @@
+ElementarySchool: Casoces
+YearGraduate: 2016-2017
+Highschool: CCNHS
+YearGraduate: 2022-2023
+ 
